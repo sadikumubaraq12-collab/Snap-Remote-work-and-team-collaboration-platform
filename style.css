@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #fafafa;
+  color: #141414;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: #141414;
+}
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+.nav-links a {
+  color: hsl(0, 0%, 41%);
+  font-size: 15px;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: black;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.btn-login {
+  color: #696969;
+  font-size: 15px;
+}
+.btn-login:hover {
+  color: #141414;
+}
+.btn-register {
+  color: #696969;
+  font-size: 15px;
+  border: 2px solid #696969;
+  padding: 10px 22px;
+  border-radius: 14px;
+}
+.btn-register:hover {
+  color: #141414;
+  border-color: #141414;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1150px;
+  margin: 40px auto;
+  padding: 0 40px;
+  gap: 60px;
+}
+.hero-content {
+  flex: 1;
+  padding-top: 40px;
+}
+.hero-content h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 40px;
+  color: #141414;
+}
+.hero-content p {
+  color: #696969;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 440px;
+  margin-bottom: 45px;
+}
+.btn-primary {
+  display: inline-block;
+  background-color: #141414;
+  color: #fafafa;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 18px 30px;
+  border-radius: 15px;
+  border: 1px solid #141414;
+  margin-bottom: 90px;
+}
+.btn-primary:hover {
+  background-color: transparent;
+  color: #141414;
+}
+.client-logos {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  color: #adadad;
+  font-weight: 700;
+  font-size: 20px;
+}
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+.hero-image img {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 20px;
+  }
+  .nav-links,
+  .nav-right {
+    display: none;
+  }
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 0;
+  }
+  .hero-image img {
+    width: 100%;
+  }
+  .hero-content {
+    padding: 40px 20px;
+  }
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content h1 br {
+    display: none;
+  }
+  .client-logos {
+    justify-content: space-between;
+    gap: 10px;
+  }
+}
